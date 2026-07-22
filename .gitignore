@@ -1,0 +1,3 @@
+# Keep private/editor-specific files out of the portfolio.
+.vscode/
+.DS_Store
